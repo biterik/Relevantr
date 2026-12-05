@@ -7,72 +7,72 @@
     "prs_merged_30d": 0,
     "prs_opened_30d": 0
   },
-  "collected_at": "2026-12-04T04:14:34Z",
-  "date": "2026-12-04",
+  "collected_at": "2026-12-05T11:55:00Z",
+  "date": "2026-12-05",
   "derived": {
-    "clones_last_30d": 186,
-    "clones_last_7d": 24,
-    "downloads_gained_30d": 2,
-    "downloads_total": 3,
+    "clones_last_30d": 180,
+    "clones_last_7d": 26,
+    "downloads_gained_30d": 4,
+    "downloads_total": 5,
     "funnel_30d": {
-      "downloads_gained": 2,
+      "downloads_gained": 4,
       "stars_gained": 1,
-      "unique_cloners": 126,
-      "unique_visitors": 19
+      "unique_cloners": 123,
+      "unique_visitors": 14
     },
-    "history_days": 111,
+    "history_days": 112,
     "per_30d": {
-      "clones": 187.1,
-      "downloads_gained": 0.8,
+      "clones": 186.5,
+      "downloads_gained": 1.4,
       "stars_gained": 0.5,
-      "unique_cloners": 120.5,
-      "unique_visitors": 17.7,
-      "views": 20.5
+      "unique_cloners": 120.3,
+      "unique_visitors": 18.1,
+      "views": 20.8
     },
     "repo_created_at": "2025-08-06T18:58:29Z",
     "star_forecast": {
-      "eta_exponential": "2027-06-11",
-      "eta_linear": "2028-08-09",
+      "eta_exponential": "2027-06-05",
+      "eta_linear": "2028-07-26",
       "next_milestone": 10,
-      "stars_per_day": 0.013
+      "stars_per_day": 0.0134
     },
     "stars_gained_30d": 1,
     "stars_gained_7d": 0,
     "stars_now": 2,
     "totals": {
-      "clones": 686,
-      "downloads_gained": 3,
+      "clones": 690,
+      "downloads_gained": 5,
       "stars_gained": 2,
-      "unique_cloners": 442,
-      "unique_visitors": 65,
-      "views": 75
+      "unique_cloners": 445,
+      "unique_visitors": 67,
+      "views": 77
     },
-    "tracking_days": 110,
+    "tracking_days": 111,
     "tracking_since": "2026-08-17",
-    "views_last_30d": 22,
-    "views_last_7d": 3,
+    "views_last_30d": 17,
+    "views_last_7d": 5,
     "views_prev_7d": 1,
     "windows": {
       "30d": {
-        "clones": 186,
-        "downloads_gained": 2,
+        "clones": 180,
+        "downloads_gained": 4,
         "stars_gained": 1,
-        "unique_visitors": 19,
-        "views": 22
+        "unique_visitors": 14,
+        "views": 17
       },
       "365d": {
-        "clones": 686,
-        "downloads_gained": 3,
+        "clones": 690,
+        "downloads_gained": 5,
         "stars_gained": 1,
-        "unique_visitors": 65,
-        "views": 75
+        "unique_visitors": 67,
+        "views": 77
       },
       "90d": {
-        "clones": 626,
-        "downloads_gained": 2,
+        "clones": 629,
+        "downloads_gained": 4,
         "stars_gained": 1,
-        "unique_visitors": 59,
-        "views": 63
+        "unique_visitors": 61,
+        "views": 65
       }
     }
   },
@@ -83,8 +83,8 @@
     "default_branch": "main",
     "fork": false,
     "open_issues": 1,
-    "pushed_at": "2026-12-03T02:12:44Z",
-    "size_kb": 3684
+    "pushed_at": "2026-12-04T04:14:38Z",
+    "size_kb": 3687
   },
   "popularity": {
     "forks": 1,
@@ -108,7 +108,7 @@
           "name": "Relevantr-2.0.0-macos-arm64.dmg"
         },
         {
-          "downloads": 1,
+          "downloads": 2,
           "name": "Relevantr-2.0.0-windows-x86_64-setup.exe"
         },
         {
@@ -136,7 +136,7 @@
           "name": "Relevantr-2.0.0-rc1-macos-arm64.dmg"
         },
         {
-          "downloads": 0,
+          "downloads": 1,
           "name": "Relevantr-2.0.0-rc1-windows-x86_64-setup.exe"
         },
         {
@@ -154,14 +154,6 @@
   "schema_version": 1,
   "traffic": {
     "clones": {
-      "2026-11-19": {
-        "count": 13,
-        "uniques": 8
-      },
-      "2026-11-20": {
-        "count": 2,
-        "uniques": 2
-      },
       "2026-11-21": {
         "count": 4,
         "uniques": 3
@@ -209,30 +201,25 @@
       "2026-12-02": {
         "count": 0,
         "uniques": 0
+      },
+      "2026-12-03": {
+        "count": 3,
+        "uniques": 2
+      },
+      "2026-12-04": {
+        "count": 1,
+        "uniques": 1
       }
     },
     "paths": [
       {
         "count": 6,
         "path": "/biterik/Relevantr",
-        "uniques": 2
-      },
-      {
-        "count": 1,
-        "path": "/biterik/Relevantr/blob/main/README.md",
         "uniques": 1
       }
     ],
     "referrers": [],
     "views": {
-      "2026-11-19": {
-        "count": 1,
-        "uniques": 1
-      },
-      "2026-11-20": {
-        "count": 2,
-        "uniques": 2
-      },
       "2026-11-21": {
         "count": 0,
         "uniques": 0
@@ -278,6 +265,14 @@
         "uniques": 1
       },
       "2026-12-02": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-03": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-04": {
         "count": 1,
         "uniques": 1
       }

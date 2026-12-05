@@ -1,72 +1,71 @@
 # biterik/Relevantr — repo vitals
 
 ![stars](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbiterik%2FRelevantr%2Fvitals%2Fbadge%2Fstars.json) ![views/week](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbiterik%2FRelevantr%2Fvitals%2Fbadge%2Fviews-week.json) 
-_Updated 2026-12-04T04:14:34Z (UTC) · machine-readable: [VITALS.json](VITALS.json) · full history: [history.ndjson](history.ndjson) · daily snapshots: [snapshots/](snapshots/)_
+_Updated 2026-12-05T11:55:00Z (UTC) · machine-readable: [VITALS.json](VITALS.json) · full history: [history.ndjson](history.ndjson) · daily snapshots: [snapshots/](snapshots/)_
 
 | | |
 |---|---|
 | Repository created | 2025-08-06 |
-| Tracked by repo-vitals since | 2026-08-17 (110 days)³ |
+| Tracked by repo-vitals since | 2026-08-17 (111 days)³ |
 
 
 ## Summary
 
 | Metric | 30 d | 90 d | 365 d |
 |---|---:|---:|---:|
-| Views | 22 | 63 | 75 |
-| Unique visitors¹ | 19 | 59 | 65 |
-| Clones | 186 | 626 | 686 |
+| Views | 17 | 65 | 77 |
+| Unique visitors¹ | 14 | 61 | 67 |
+| Clones | 180 | 629 | 690 |
 | Stars gained | 1 | 1 | 1 |
-| Release downloads gained | 2 | 2 | 3 |
+| Release downloads gained | 4 | 4 | 5 |
 
 ¹ sum of daily unique counts — an upper bound on true period uniques.
 
 ## Since tracking began
 
-Everything recorded so far, from 2026-08-17 (110 days) — the total, and the same total expressed as an average rate.
+Everything recorded so far, from 2026-08-17 (111 days) — the total, and the same total expressed as an average rate.
 
 | Metric | Total | Average / 30 d |
 |---|---:|---:|
-| Views | 75 | 20.5 |
-| Unique visitors¹ | 65 | 17.7 |
-| Clones | 686 | 187.1 |
-| Unique cloners¹ | 442 | 120.5 |
+| Views | 77 | 20.8 |
+| Unique visitors¹ | 67 | 18.1 |
+| Clones | 690 | 186.5 |
+| Unique cloners¹ | 445 | 120.3 |
 | Stars gained | 2 | 0.5 |
-| Release downloads gained | 3 | 0.8 |
+| Release downloads gained | 5 | 1.4 |
 
 Averages are the total divided by days tracked, times 30 — not a projection.
 
 ## Trends — last 30 days
 
 ```
-views  █▁▁▂▆▂▂▁▁▁▁▁▁▁▂▃▁▁▁▁▁▁▂▁▁▂▂▂··  (22 total)
-clones ▄▅▂▄▂▂▄▂▆▂█▂▃▆▅▂▂▇▃▂▂▁▁▂▆▂▂▁··  (186 total)
+views  ▁▁▂█▂▂▁▁▁▁▁▁▁▂▄▁▁▁▁▁▁▂▁▁▂▂▂▂▂·  (17 total)
+clones ▅▂▄▂▂▄▂▆▂█▂▃▆▅▂▂▇▃▂▂▁▁▂▆▂▂▁▂▁·  (180 total)
 ```
 
 ('·' = day without data)
 
-Stars: **2** (+1 in 30 d, +0 in 7 d)Next milestone **10★**: ~2028-08-09 (linear, 0.013★/day) · ~2027-06-11 (exponential) — naive 90-day extrapolation²
+Stars: **2** (+1 in 30 d, +0 in 7 d)Next milestone **10★**: ~2028-07-26 (linear, 0.0134★/day) · ~2027-06-05 (exponential) — naive 90-day extrapolation²
 
-**Conversion funnel (30 d):** 19 unique visitors → 126 unique cloners → 1 stars gained → 2 downloads gained
+**Conversion funnel (30 d):** 14 unique visitors → 123 unique cloners → 1 stars gained → 4 downloads gained
 
 ## Where visitors come from (14-day window)
 
 
 | Popular path | Views | Unique |
 |---|---:|---:|
-| `/biterik/Relevantr` | 6 | 2 |
-| `/biterik/Relevantr/blob/main/README.md` | 1 | 1 |
+| `/biterik/Relevantr` | 6 | 1 |
 
 ## Releases
 
 | Tag | Published | Downloads |
 |---|---|---:|
-| v2.0.0 | 2026-09-03 | 2 |
-| v2.0.0-rc1 | 2026-08-31 | 1 |
+| v2.0.0 | 2026-09-03 | 3 |
+| v2.0.0-rc1 | 2026-08-31 | 2 |
 
-Total release downloads: **3** — GitHub's lifetime
+Total release downloads: **5** — GitHub's lifetime
 counter, which starts at each release's publication, not at the tracking start
-date above (+2 in 30 d).
+date above (+4 in 30 d).
 
 ## Activity (last 30 days)
 
@@ -88,7 +87,7 @@ Interactive dashboard: [index.html](index.html) on this branch (raw URLs don't
 render HTML — view it via GitHub Pages on the vitals branch, the repo-vitals
 hub, or locally: `git clone -b vitals … && python -m http.server`).
 A copy of this report named with the repo and today's date lives at
-[reports/biterik-Relevantr-2026-12-04.md](reports/biterik-Relevantr-2026-12-04.md)
+[reports/biterik-Relevantr-2026-12-05.md](reports/biterik-Relevantr-2026-12-05.md)
 — safe to download standalone.
 
 <sub>[repo-vitals](https://github.com/biterik/repo-vitals) by Erik Bitzek —
