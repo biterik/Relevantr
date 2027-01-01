@@ -1,21 +1,21 @@
 # biterik/Relevantr — repo vitals
 
 ![stars](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbiterik%2FRelevantr%2Fvitals%2Fbadge%2Fstars.json) ![views/week](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbiterik%2FRelevantr%2Fvitals%2Fbadge%2Fviews-week.json) 
-_Updated 2026-12-31T10:51:20Z (UTC) · machine-readable: [VITALS.json](VITALS.json) · full history: [history.ndjson](history.ndjson) · daily snapshots: [snapshots/](snapshots/)_
+_Updated 2027-01-01T11:00:50Z (UTC) · machine-readable: [VITALS.json](VITALS.json) · full history: [history.ndjson](history.ndjson) · daily snapshots: [snapshots/](snapshots/)_
 
 | | |
 |---|---|
 | Repository created | 2025-08-06 |
-| Tracked by repo-vitals since | 2026-08-17 (137 days)³ |
+| Tracked by repo-vitals since | 2026-08-17 (138 days)³ |
 
 
 ## Summary
 
 | Metric | 30 d | 90 d | 365 d |
 |---|---:|---:|---:|
-| Views | 10 | 53 | 84 |
-| Unique visitors¹ | 10 | 49 | 74 |
-| Clones | 240 | 697 | 926 |
+| Views | 9 | 53 | 84 |
+| Unique visitors¹ | 9 | 49 | 74 |
+| Clones | 242 | 697 | 928 |
 | Stars gained | 0 | 1 | 1 |
 | Release downloads gained | 2 | 4 | 5 |
 
@@ -23,14 +23,14 @@ _Updated 2026-12-31T10:51:20Z (UTC) · machine-readable: [VITALS.json](VITALS.js
 
 ## Since tracking began
 
-Everything recorded so far, from 2026-08-17 (137 days) — the total, and the same total expressed as an average rate.
+Everything recorded so far, from 2026-08-17 (138 days) — the total, and the same total expressed as an average rate.
 
 | Metric | Total | Average / 30 d |
 |---|---:|---:|
-| Views | 84 | 18.4 |
-| Unique visitors¹ | 74 | 16.2 |
-| Clones | 926 | 202.8 |
-| Unique cloners¹ | 598 | 130.9 |
+| Views | 84 | 18.3 |
+| Unique visitors¹ | 74 | 16.1 |
+| Clones | 928 | 201.7 |
+| Unique cloners¹ | 600 | 130.4 |
 | Stars gained | 2 | 0.4 |
 | Release downloads gained | 5 | 1.1 |
 
@@ -39,15 +39,15 @@ Averages are the total divided by days tracked, times 30 — not a projection.
 ## Trends — last 30 days
 
 ```
-views  ▅▅▅▁▁▅▅▁▅▁▁▁▁▁█▁▁▁▅▁▁▅▁▁▁▁▁▁▁·  (10 total)
-clones ▁▂▁▅▅▄▂▂▄▂▂▄▁▅▅█▂▁▅▂▄▂▁▄▂▄▂▁▂·  (240 total)
+views  ▅▅▁▁▅▅▁▅▁▁▁▁▁█▁▁▁▅▁▁▅▁▁▁▁▁▁▁▁·  (9 total)
+clones ▁▁▄▅▄▂▁▄▁▁▄▁▅▄█▂▁▅▂▄▂▁▄▂▄▂▁▂▁·  (242 total)
 ```
 
 ('·' = day without data)
 
-Stars: **2** (+0 in 30 d, +0 in 7 d)Next milestone **10★**: ~2028-05-10 (linear, 0.0161★/day) · ~2027-05-05 (exponential) — naive 90-day extrapolation²
+Stars: **2** (+0 in 30 d, +0 in 7 d)Next milestone **10★**: ~2028-05-15 (linear, 0.016★/day) · ~2027-05-07 (exponential) — naive 90-day extrapolation²
 
-**Conversion funnel (30 d):** 10 unique visitors → 156 unique cloners → 0 stars gained → 2 downloads gained
+**Conversion funnel (30 d):** 9 unique visitors → 158 unique cloners → 0 stars gained → 2 downloads gained
 
 ## Where visitors come from (14-day window)
 
@@ -87,7 +87,7 @@ Interactive dashboard: [index.html](index.html) on this branch (raw URLs don't
 render HTML — view it via GitHub Pages on the vitals branch, the repo-vitals
 hub, or locally: `git clone -b vitals … && python -m http.server`).
 A copy of this report named with the repo and today's date lives at
-[reports/biterik-Relevantr-2026-12-31.md](reports/biterik-Relevantr-2026-12-31.md)
+[reports/biterik-Relevantr-2027-01-01.md](reports/biterik-Relevantr-2027-01-01.md)
 — safe to download standalone.
 
 <sub>[repo-vitals](https://github.com/biterik/repo-vitals) by Erik Bitzek —
